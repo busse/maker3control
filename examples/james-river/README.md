@@ -6,6 +6,10 @@
 
 ## Bench test 01 · One turn, two motions
 
+![Rear crank, offset pin and front wheel in sync](01-motion.gif)
+
+The animation shows ideal motion. The same shaft looks clockwise from one end and counterclockwise from the other.
+
 ![Front and rear assembly views with guide placement](assembly.svg)
 
 The rear crank turns a 98 mm wheel directly. A pin 16 mm off center moves in a vertical slot. The slot absorbs vertical motion while the horizontal component moves the rapids. This is a Scotch yoke. One revolution should give one wheel turn and one out-and-back cycle with **32 mm nominal travel**. Clearance can reduce measured travel. The rear crank isolates the sliding load before we try the right-angle drive needed for the side handle.
