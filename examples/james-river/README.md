@@ -4,6 +4,8 @@
 
 **Design target.** This AI-generated rendering combines several eras of Richmond. The apparent gear train is illustrative. The skyline, train, boat and finished enclosure are future work tracked in [issue #3](https://github.com/busse/maker3control/issues/3).
 
+**[Bench test 03 · Fold-up transmission](fold.md)** is the lower-part-count side drive. Use sheets 01–03 and 06. Skip 04 and 05. Choose your drive before trimming the axle.
+
 **[Bench test 02 · Side crank and transmission](drive.md)** adds two cut sheets, a side-mounted crank and a 2:1 reduction. Choose the drive before gluing the rear disk or trimming the axle.
 
 ## Bench test 01 · One turn, two motions
