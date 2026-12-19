@@ -1,0 +1,20 @@
+# Extracted Cricut material — never commit
+research/
+*.asar
+*.strings
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+*.log
+MEMBER_CARE_DRAFT.md
+Maker3Diagnostics/
+dist/
+build/
+node_modules/

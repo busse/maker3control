@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maker3"
+version = "0.1.0a1"
+license = {file = "LICENSE"}
+readme = "README.md"
+description = "Maker 3 SVG planning and experimental status tools"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+serial = ["pyserial>=3.5"]
+interop = ["cryptography>=43"]
+dev = ["pytest>=8", "pyserial>=3.5", "cryptography>=43"]
+
+[project.scripts]
+maker3 = "maker3.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["maker3*"]
