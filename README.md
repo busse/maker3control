@@ -12,6 +12,12 @@ Turn a custom SVG into a mat you can review in Cricut Design Space. The example 
 
 Designed for **GPT-6.3 Astra** with desktop control on macOS. **YMMV with other models and app versions.** You can also follow the steps yourself. The Python tools run locally without a model or an API key.
 
+## Demo 02 · [The Observatory](examples/observatory/README.md)
+
+[![Two illustrated positions of a rotating shutter inside an octagonal paper observatory](examples/observatory/observatory.png)](examples/observatory/README.md)
+
+Turn a paper sleeve 45° to switch between sunbursts and star trails. The [three SVGs and assembly guide](examples/observatory/README.md) include a removable faceted dome and a cut-only sleeve. This prototype has passed digital geometry checks. Physical fit and Design Space import are untested.
+
 ## Try the lantern
 
 ![Flat pattern with dashed orange folds and the four Design Space steps](docs/images/workflow.png)
