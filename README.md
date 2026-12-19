@@ -18,6 +18,12 @@ Designed for **GPT-6.3 Astra** with desktop control on macOS. **YMMV with other 
 
 Turn a paper sleeve 45° to switch between sunbursts and star trails. The [three SVGs and assembly guide](examples/observatory/README.md) include a removable faceted dome and a cut-only sleeve. This prototype has passed digital geometry checks. We verified all three mat previews and Maker 3 tool prompts in Design Space. Physical fit is untested.
 
+## Demo 03 · [Bay Light](examples/bay-light/README.md)
+
+[![A lighthouse and sloop against an orange sunset](examples/bay-light/bay-light.png)](examples/bay-light/README.md)
+
+Move sideways to see the sloop shift against the sun. Two folded side walls on each of the first two panels give this paper theater an inch of depth. The [three SVGs](examples/bay-light/README.md) passed digital geometry checks. Design Space import and physical fit are untested.
+
 ## Try the lantern
 
 ![Flat pattern with dashed orange folds and the four Design Space steps](docs/images/workflow.png)
