@@ -16,7 +16,7 @@ Designed for **GPT-6.3 Astra** with desktop control on macOS. **YMMV with other 
 
 [![Two illustrated positions of a rotating shutter inside an octagonal paper observatory](examples/observatory/observatory.png)](examples/observatory/README.md)
 
-Turn a paper sleeve 45° to switch between sunbursts and star trails. The [three SVGs and assembly guide](examples/observatory/README.md) include a removable faceted dome and a cut-only sleeve. This prototype has passed digital geometry checks. Physical fit and Design Space import are untested.
+Turn a paper sleeve 45° to switch between sunbursts and star trails. The [three SVGs and assembly guide](examples/observatory/README.md) include a removable faceted dome and a cut-only sleeve. This prototype has passed digital geometry checks. We verified all three mat previews and Maker 3 tool prompts in Design Space. Physical fit is untested.
 
 ## Try the lantern
 

@@ -6,7 +6,7 @@
 
 Hold the blue tower still and roll the purple sleeve through either thumb opening. A turn of about 45° swaps the sunburst and the star trail. The copper dome lifts off for adjustment. The assembly is open underneath and rests on a flat tabletop.
 
-This is a design study. The drawings show the intended effect. The SVG geometry has been checked digitally, but Design Space import, wheel travel, physical clearances and light output are untested. Use **a cool battery LED only**. Never use a flame.
+This is a design study. The drawings show the intended effect. We verified import, alignment in all three mat previews and the Maker 3 tool prompts. We stopped before loading. Scoring, cutting, physical fit and light output remain untested. Use **a cool battery LED only**. Never use a flame.
 
 ## Download the three SVGs
 
@@ -33,6 +33,16 @@ Use **Download raw file** on each link. Keep the PNGs for reference only.
 3. Select the two layers of **one part** and choose **Attach**. Repeat separately for the other scored part. Leave the sleeve as a single cut layer. Do not attach all three pieces together.
 4. On Prepare, check three color mats, mirror off, one copy. The tower and dome each need both operations. The sleeve needs eight alternating openings and **no score lines**. Stop if the creases appear as cuts or the dome tips are clipped. The dome needs at least 11.2 inches of usable width.
 5. Test fine details on scrap before committing good stock. Follow the app's material and tool prompts. The dome has small glue tabs. Lift the mat away from the paper gently to avoid tearing them.
+
+### Verified Maker 3 setup
+
+With Light Cardstock (65 lb / 176 gsm), default pressure and mirroring off, Design Space showed the following order. Leave Clamp A empty on all three mats. The mat order differs from the SVG filenames.
+
+| Mat | Part | Clamp B prompt |
+| --- | --- | --- |
+| 1 | Navy tower | Single Scoring Wheel (01), then Fine-Point Blade |
+| 2 | Purple sleeve | Fine-Point Blade only |
+| 3 | Copper dome | Single Scoring Wheel (01), then Fine-Point Blade |
 
 ## Assembly
 
