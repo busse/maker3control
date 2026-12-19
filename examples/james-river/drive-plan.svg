@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 465" width="900" height="465">
+<rect width="900" height="465" fill="#102940"/>
+<g fill="#fff3d8" font-family="DejaVu Sans,sans-serif">
+<text x="30" y="38" font-weight="bold" font-size="23">TEST 02   /   Top view with frame facing down</text>
+<text x="30" y="68" font-size="17">Dimensions in mm from the wheel axis. Thicknesses exaggerated for clarity.</text>
+<g transform="translate(250 310) scale(4 -4)">
+<path fill="#3e6077" d="M-60 -2H120V0H-60Z"/>
+<path fill="#bd8350" d="M-5 -7H5V5H-5Z M30 25H135V35H30Z"/>
+<path fill="#eea741" d="M-48 1H48V3H-48Z M130 -6H132V66H130Z"/>
+<path fill="#ff674e" d="M132 50H155V60H132Z M154 45H156V65H154Z"/>
+<path fill="#fff3d8" d="M-42.5 3H-37.5V12.5H-42.5Z M37.5 3H42.5V12.5H37.5Z"/>
+<path fill="#4ed3c3" d="M38.6 13H41.4V53H38.6Z"/>
+<path fill="#6492aa" d="M59 0H75V1H61V45H59Z M104 0H120V1H106V45H104Z"/>
+<path stroke="#fff3d8" stroke-width=".32" stroke-dasharray="1 1" d="M0 0V-14M40 0V-14M60 0V-14M105 0V-14M130 0V-14 M15 30H29 M15 0V30"/>
+</g>
+<g font-size="18" text-anchor="middle">
+<text x="160" y="260" fill="#eea741">Peg wheel</text>
+<text x="286" y="241">30</text>
+<text x="410" y="96" fill="#4ed3c3">Pinion</text>
+<text x="580" y="114">Bearings</text>
+<text x="820" y="33" fill="#ff8870">Grip</text>
+<text x="250" y="391">0</text><text x="410" y="391">40</text><text x="490" y="391">60</text>
+<text x="670" y="391">105</text><text x="770" y="391">130</text>
+<text x="450" y="438" font-size="17">Front wheel and waves omitted   •   Assembly reference only</text>
+</g></g></svg>
