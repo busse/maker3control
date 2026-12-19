@@ -10,7 +10,7 @@ The Python tests cover framing, setup failures, timeouts, terminal input, privat
 
 ### Optional upstream comparison
 
-For comparison against [FreeKnife's upstream device module](https://github.com/OddPig/FreeKnife/blob/main/src/main/UnofficialCricutDevice/index.js), set `FREEKNIFE_JS` to the absolute path of a separately obtained, trusted copy before running pytest. The harness checks SHA-256 against `9109ed8194d68084a6067bd6349bf054e8327bf83167cc28386e741d3f07ba4e`. It uses an in-memory serial substitute and synthetic replies. The repository includes no upstream module. A passing comparison is evidence about the reference client only.
+For comparison against [FreeKnife's upstream device module](https://github.com/OddPig/FreeKnife/blob/3dd2bc62041800d2300c32805bc48a63c5d8e1a2/src/main/UnofficialCricutDevice/index.js), set `FREEKNIFE_JS` to the absolute path of a separately obtained, trusted copy before running pytest. The harness checks SHA-256 against `9109ed8194d68084a6067bd6349bf054e8327bf83167cc28386e741d3f07ba4e`. It uses an in-memory serial substitute and synthetic replies. The repository includes no upstream module. A passing comparison is evidence about the reference client only.
 
 ## Serial limitations
 

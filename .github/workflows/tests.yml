@@ -1,0 +1,50 @@
+name: Tests
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python: '3.12'
+          - os: macos-latest
+            python: '3.14'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+      - name: Install test dependencies
+        run: python -m pip install '.[dev]'
+      - name: Test Design Space helper against mock controls
+        run: node --test tools/design_space_square.test.cjs
+      - name: Fetch and verify the FreeKnife test reference
+        env:
+          REV: 3dd2bc62041800d2300c32805bc48a63c5d8e1a2
+          SHA256: 9109ed8194d68084a6067bd6349bf054e8327bf83167cc28386e741d3f07ba4e
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --silent --show-error --retry 3 --max-time 30 \
+            "https://raw.githubusercontent.com/OddPig/FreeKnife/$REV/src/main/UnofficialCricutDevice/index.js" \
+            --output freeknife.js
+          echo "$SHA256  freeknife.js" | shasum -a 256 -c -
+      - name: Test Python package and mocked serial interoperability
+        env:
+          FREEKNIFE_JS: ${{ runner.temp }}/freeknife.js
+        run: python -m pytest -q -rs

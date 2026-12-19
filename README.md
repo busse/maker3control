@@ -2,6 +2,10 @@
 
 # maker3control
 
+[![Build status](https://github.com/busse/maker3control/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/busse/maker3control/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/github/license/busse/maker3control)](LICENSE)
+[![Latest release including prereleases](https://img.shields.io/github/v/release/busse/maker3control?include_prereleases)](https://github.com/busse/maker3control/releases)
+
 **[Alpha 1](CHANGELOG.md) · [MIT](LICENSE) · [Astra walkthrough](docs/ASTRA.md) · [Download the SVG](https://raw.githubusercontent.com/busse/maker3control/main/examples/starling-house/starling-house.svg)**
 
 Turn a custom SVG into a mat you can review in Cricut Design Space. The example is **Starling House**, a four-sided paper lantern with arched windows, star cutouts and a single glue tab. The illustration above shows the intended result. The physical build is still untested.
@@ -59,7 +63,7 @@ python -m pytest -q
 node --test tools/design_space_square.test.cjs
 ```
 
-Use Node.js 22+ for the JavaScript tests. The optional upstream tests skip unless you supply the reference module separately. See [status and test notes](docs/STATUS.md) and the [square rehearsal](DESIGN_SPACE.md).
+Use Node.js 22+ for the JavaScript tests. GitHub Actions runs both suites on Linux (Python 3.12) and macOS (Python 3.14) for pushes and pull requests. CI downloads and verifies a pinned FreeKnife module. Local runs skip the upstream comparisons unless you supply it separately. See [status and test notes](docs/STATUS.md) and the [square rehearsal](DESIGN_SPACE.md).
 
 **Hardware boundary.** The standalone CLI cannot transmit a motion job. Experimental serial status can reset session state and clear machine errors. The CLI examples above run offline. Keep credentials, device identifiers and raw logs out of issues.
 
