@@ -12,6 +12,14 @@ Turn a custom SVG into a mat you can review in Cricut Design Space. The example 
 
 Designed for **GPT-6.3 Astra** with desktop control on macOS. **YMMV with other models and app versions.** You can also follow the steps yourself. The Python tools run locally without a model or an API key.
 
+## [Kestrel K–01 · Exploration corvette](examples/kestrel/README.md)
+
+[![Paper Kestrel with swept wings, twin drives and an orange cargo pod extended from the hull](examples/kestrel/kestrel.png)](examples/kestrel/README.md)
+
+Build a 10-inch paper spacecraft from four sheets of cardstock. The cargo pod is designed to slide out from either side. Start with the [four cut files](examples/kestrel/README.md#four-sheets), compare your layout with the [Design Space screenshots](examples/kestrel/README.md#design-space-mat-previews), then follow the [assembly guide](examples/kestrel/README.md#assemble).
+
+We verified all four mat previews. Cutting, physical fit and compatibility with other ships remain untested.
+
 ## Demo 02 · [The Observatory](examples/observatory/README.md)
 
 [![Two illustrated positions of a rotating shutter inside an octagonal paper observatory](examples/observatory/observatory.png)](examples/observatory/README.md)
